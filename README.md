@@ -107,3 +107,4 @@ This setup is optimized for single-node local development. For scaling in produc
 
 This setup is prepared and maintained by a DevOps/Cloud Engineer to support development and testing of containerized microservices. The focus is on clean infrastructure, reproducibility, and future portability to cloud-native platforms.
 
+trigger test
