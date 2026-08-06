@@ -29,12 +29,12 @@ jobs:
 
     - name: Build and push backend
       run: |
-        docker build -t mern-backend:latest ./backend
+        docker build -t mern-backend:latest ./mern/backend
         docker tag mern-backend:latest ${{ steps.login-ecr.outputs.registry }}/mern-stack-app:backend-${GITHUB_RUN_NUMBER}
         docker push ${{ steps.login-ecr.outputs.registry }}/mern-stack-app:backend-${GITHUB_RUN_NUMBER}
 
     - name: Build and push frontend
       run: |
-        docker build -t mern-frontend:latest ./frontend
+        docker build -t mern-frontend:latest ./mern/frontend
         docker tag mern-frontend:latest ${{ steps.login-ecr.outputs.registry }}/mern-stack-app:frontend-${GITHUB_RUN_NUMBER}
         docker push ${{ steps.login-ecr.outputs.registry }}/mern-stack-app:frontend-${GITHUB_RUN_NUMBER}
